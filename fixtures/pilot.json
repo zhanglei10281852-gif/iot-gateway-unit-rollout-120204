@@ -124,6 +124,13 @@
       "kind": "intA",
       "amp": 33,
       "saturation": false
+    },
+    {
+      "arrives": 245,
+      "gateway": "west",
+      "kind": "rollback-request",
+      "fromRev": "c7",
+      "requestedRev": "c6"
     }
   ],
   "inService": [
@@ -134,6 +141,18 @@
       "owner": "east-desk",
       "openedAt": 101,
       "state": "acknowledged"
+    }
+  ],
+  "availability": [
+    {
+      "point": "B1-17",
+      "effective": 120,
+      "legacyMaintainer": "east-desk"
+    },
+    {
+      "point": "B2-06",
+      "effective": 210,
+      "legacyMaintainer": "west-desk"
     }
   ]
 }
