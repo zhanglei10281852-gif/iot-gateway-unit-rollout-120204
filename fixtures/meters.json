@@ -1,0 +1,80 @@
+{
+  "points": [
+    {
+      "id": "B1-17",
+      "legacy": "current-17",
+      "candidates": [
+        "M17L",
+        "M17H"
+      ],
+      "clearBandA": [
+        32,
+        34
+      ]
+    },
+    {
+      "id": "B2-06",
+      "legacy": "current-06",
+      "candidates": [
+        "M06"
+      ],
+      "clearBandA": [
+        40,
+        42
+      ]
+    }
+  ],
+  "meters": [
+    {
+      "device": "M17L",
+      "gateway": "east",
+      "rangeA": [
+        0,
+        36
+      ],
+      "stepA": 1,
+      "calibration": "l5",
+      "format": "intA"
+    },
+    {
+      "device": "M17H",
+      "gateway": "east",
+      "rangeA": [
+        20,
+        180
+      ],
+      "stepA": 0.125,
+      "calibration": "h7",
+      "format": "segments"
+    },
+    {
+      "device": "M06",
+      "gateway": "west",
+      "rangeA": [
+        0,
+        80
+      ],
+      "stepA": 1,
+      "calibration": "w6",
+      "format": "intA"
+    }
+  ],
+  "gateways": [
+    {
+      "id": "east",
+      "formats": [
+        "intA",
+        "segments"
+      ],
+      "channels": 2
+    },
+    {
+      "id": "west",
+      "formats": [
+        "intA",
+        "segments"
+      ],
+      "channels": 1
+    }
+  ]
+}

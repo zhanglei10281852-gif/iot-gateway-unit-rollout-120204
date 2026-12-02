@@ -1,0 +1,139 @@
+{
+  "policyOld": {
+    "rev": "c6",
+    "type": "intA",
+    "rise": 35,
+    "clear": 33,
+    "confirmCount": 3
+  },
+  "policyNext": {
+    "rev": "c7",
+    "type": "segments",
+    "rise": 35.25,
+    "clear": 33.5,
+    "confirmCount": 3
+  },
+  "subscriptions": [
+    {
+      "id": "slim-panel",
+      "format": "intA",
+      "station": "east"
+    },
+    {
+      "id": "ops",
+      "format": "segments",
+      "station": "east"
+    }
+  ],
+  "events": [
+    {
+      "arrives": 110,
+      "device": "M17L",
+      "sampled": 107,
+      "boot": "b2",
+      "seq": 4,
+      "rev": "c6",
+      "kind": "intA",
+      "amp": 35,
+      "saturation": false
+    },
+    {
+      "arrives": 127,
+      "device": "M17L",
+      "sampled": 126,
+      "boot": "b2",
+      "seq": 5,
+      "rev": "c6",
+      "kind": "intA",
+      "amp": 36,
+      "saturation": true
+    },
+    {
+      "arrives": 132,
+      "gateway": "east",
+      "kind": "stored",
+      "rev": "c7"
+    },
+    {
+      "arrives": 142,
+      "device": "M17H",
+      "sampled": 139,
+      "boot": "b1",
+      "seq": 32,
+      "rev": "c7",
+      "kind": "segments",
+      "scaleDenominator": 8,
+      "minRaw": 282,
+      "maxRaw": 288,
+      "calibration": "h7"
+    },
+    {
+      "arrives": 149,
+      "device": "M17H",
+      "kind": "applied",
+      "boot": "b1",
+      "rev": "c7",
+      "fromSampleSeq": 30
+    },
+    {
+      "arrives": 153,
+      "device": "M17L",
+      "sampled": 130,
+      "boot": "b2",
+      "seq": 6,
+      "rev": "c6",
+      "kind": "intA",
+      "amp": 36,
+      "saturation": true
+    },
+    {
+      "arrives": 170,
+      "device": "M17H",
+      "sampled": 168,
+      "boot": "b1",
+      "seq": 35,
+      "rev": "c7",
+      "kind": "segments",
+      "scaleDenominator": 8,
+      "minRaw": 265,
+      "maxRaw": 270,
+      "calibration": "h7"
+    },
+    {
+      "arrives": 195,
+      "gateway": "east",
+      "kind": "rollback-request",
+      "fromRev": "c7",
+      "requestedRev": "c6"
+    },
+    {
+      "arrives": 222,
+      "device": "M17L",
+      "kind": "applied",
+      "boot": "b3",
+      "rev": "c6",
+      "fromSampleSeq": 1
+    },
+    {
+      "arrives": 229,
+      "device": "M17L",
+      "sampled": 228,
+      "boot": "b3",
+      "seq": 3,
+      "rev": "c6",
+      "kind": "intA",
+      "amp": 33,
+      "saturation": false
+    }
+  ],
+  "inService": [
+    {
+      "case": "AL-49",
+      "point": "B1-17",
+      "openedBy": "c6",
+      "owner": "east-desk",
+      "openedAt": 101,
+      "state": "acknowledged"
+    }
+  ]
+}
