@@ -30,3 +30,9 @@ test('附加运行资料中的设备和时间可相互核对', () => {
   assert(ack.t < received.t && received.t < forwarded.t);
   assert.equal(ack.seq, forwarded.seq);
 });
+test('三份样本的有效覆盖横跨更正后的接线时间范围', () => {
+  const lo = Math.max(...extra.samples.map(frame => frame.coverage[0]));
+  const hi = Math.min(...extra.samples.map(frame => frame.coverage[1]));
+  const [start, end] = extra.corrections.find(event => event.interpolatedRange).interpolatedRange;
+  assert(start < lo && lo < hi && hi < end);
+});

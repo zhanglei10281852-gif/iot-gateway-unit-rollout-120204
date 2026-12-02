@@ -75,19 +75,31 @@
       "intervalA": [
         31.125,
         33.75
+      ],
+      "coverage": [
+        260,
+        264
       ]
     },
     {
       "at": 262,
       "boot": "b2",
       "device": "M28",
-      "valueA": 7
+      "valueA": 7,
+      "coverage": [
+        261,
+        266
+      ]
     },
     {
       "at": 264,
       "boot": "c3",
       "device": "main",
-      "valueA": 26
+      "valueA": 26,
+      "coverage": [
+        262,
+        267
+      ]
     }
   ],
   "corrections": [

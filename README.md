@@ -14,4 +14,4 @@
 
 intA 为按最近整安培取整的样本。saturation 表示设备处在量程顶，顶值本身不能区分刚达到量程与明显超量程。segments 的 minRaw 和 maxRaw 经 scaleDenominator 换算为安培区间，calibration 是样本采用的校准。stored 是网关接收记录，applied 是设备带启动次代和起始样本号的采用证据。事件用机房相对秒记录，按 arrives 排列。配置里的 clearBandA 是测点允许使用的回差设定范围。
 
-branch-editor.json 的 edge 是接线有效区间及各表沿支路的符号，offsetA 是仪表校准记录的偏移范围。出现接线更正时，interpolatedRange 表示交换发生的参考时钟范围。clients 中 seq 的编号仅在发送方进程内有意义。
+branch-editor.json 的 edge 是接线有效区间及各表沿支路的符号，offsetA 是仪表校准记录的偏移范围。出现接线更正时，interpolatedRange 表示交换发生的参考时钟范围。clients 中 seq 的编号仅在发送方进程内有意义。 samples 的 coverage 是原始记录有效的站钟参考区间，at 是采样锚点，coverage 边界仍受该站的时钟误差约束。
