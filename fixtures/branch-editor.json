@@ -1,0 +1,174 @@
+{
+  "edges": [
+    {
+      "id": "cab1",
+      "point": "B1-17",
+      "direction": "in",
+      "parent": "bus-east",
+      "window": [
+        0,
+        263
+      ]
+    },
+    {
+      "id": "cab1",
+      "point": "B1-17",
+      "direction": "out",
+      "parent": "bus-east",
+      "window": [
+        263,
+        null
+      ]
+    },
+    {
+      "id": "cab2",
+      "point": "B1-28",
+      "direction": "out",
+      "parent": "bus-east",
+      "window": [
+        0,
+        null
+      ]
+    }
+  ],
+  "calibrations": [
+    {
+      "device": "M17H",
+      "rev": "h7",
+      "ambientC": [
+        16,
+        32
+      ],
+      "offsetA": [
+        -0.375,
+        0.125
+      ],
+      "window": [
+        125,
+        249
+      ]
+    },
+    {
+      "device": "M17H",
+      "rev": "h8",
+      "ambientC": [
+        20,
+        38
+      ],
+      "offsetA": [
+        -0.125,
+        0.25
+      ],
+      "window": [
+        249,
+        null
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "at": 261,
+      "boot": "b1",
+      "ambient": 22,
+      "device": "M17H",
+      "rev": "h8",
+      "intervalA": [
+        31.125,
+        33.75
+      ]
+    },
+    {
+      "at": 262,
+      "boot": "b2",
+      "device": "M28",
+      "valueA": 7
+    },
+    {
+      "at": 264,
+      "boot": "c3",
+      "device": "main",
+      "valueA": 26
+    }
+  ],
+  "corrections": [
+    {
+      "arrives": 382,
+      "device": "M17H",
+      "kind": "calibration-correction",
+      "rev": "h7",
+      "validUntil": 237
+    },
+    {
+      "arrives": 413,
+      "edge": "cab1",
+      "kind": "wiring-time-correction",
+      "interpolatedRange": [
+        258,
+        269
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "t": 176,
+      "actor": "old-panel",
+      "kind": "offline",
+      "point": "current-17"
+    },
+    {
+      "t": 189,
+      "actor": "old-panel",
+      "kind": "ack",
+      "ticket": "AL-49",
+      "seq": 17
+    },
+    {
+      "t": 243,
+      "actor": "ops",
+      "kind": "handoff-start",
+      "ticket": "AL-49",
+      "to": "oncall-2",
+      "seq": 753
+    },
+    {
+      "t": 271,
+      "actor": "ops",
+      "kind": "handoff-arrived",
+      "ticket": "AL-49",
+      "seq": 767
+    },
+    {
+      "t": 284,
+      "actor": "old-panel",
+      "kind": "ack-forwarded",
+      "ticket": "AL-49",
+      "seq": 17
+    }
+  ],
+  "devices": [
+    {
+      "id": "M28",
+      "point": "B1-28",
+      "gateway": "east",
+      "rangeA": [
+        0,
+        64
+      ],
+      "format": "intA"
+    },
+    {
+      "id": "main",
+      "point": "bus-east",
+      "gateway": "east",
+      "rangeA": [
+        0,
+        150
+      ],
+      "format": "intA"
+    }
+  ],
+  "maxClockUncertaintyMs": {
+    "east": 160,
+    "west": 330
+  }
+}

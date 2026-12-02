@@ -20,3 +20,13 @@ test('设备采用回报在新版首批样本之后到达', () => {
   const applied = pilot.events.find(e => e.kind === 'applied');
   assert(pilot.events.some(e => e.device === applied.device && e.rev === applied.rev && e.seq >= applied.fromSampleSeq && e.arrives < applied.arrives));
 });
+const extra = await read('branch-editor.json');
+test('附加运行资料中的设备和时间可相互核对', () => {
+  const edges = extra.edges.filter(edge => edge.id === 'cab1');
+  assert.equal(edges[0].window[1], edges[1].window[0]);
+  assert.notEqual(edges[0].direction, edges[1].direction);
+  const [ack, received] = [extra.clients.find(e => e.kind === 'ack'), extra.clients.find(e => e.kind === 'handoff-arrived')];
+  const forwarded = extra.clients.find(e => e.kind === 'ack-forwarded');
+  assert(ack.t < received.t && received.t < forwarded.t);
+  assert.equal(ack.seq, forwarded.seq);
+});
